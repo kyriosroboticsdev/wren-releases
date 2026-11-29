@@ -2,17 +2,17 @@ Origin: Wren
 Label: Wren
 Suite: beta
 Codename: beta
-Date: Mon, 19 Oct 2026 01:17:46 GMT
+Date: Sun, 29 Nov 2026 22:49:09 GMT
 Architectures: amd64 arm64 all
 Components: main
 Description: Wren OS packages
 MD5Sum:
- bb3c93d831170ff93a0046948f4998b8     5648 main/binary-amd64/Packages
- 9631775427cbf7771d576f17f016c1eb     1334 main/binary-amd64/Packages.gz
- 2c8fa3ccce1f3bd0dc00c7115ce57074     3386 main/binary-arm64/Packages
- 9fcc122070d466529a9484d1b05f3230      897 main/binary-arm64/Packages.gz
+ 569700b0eb20c2697d4252e5aceb2117     5681 main/binary-amd64/Packages
+ 4314f54ddc82e1f2be2f7b062505d727     1380 main/binary-amd64/Packages.gz
+ da23f1cdf601104a17f5b96ca92fbb11     3423 main/binary-arm64/Packages
+ 0b162c376a191eb6bd6427c2200dad41      938 main/binary-arm64/Packages.gz
 SHA256:
- b86f7c2b41c1ab692991b5db070649f6f3c4b189f00995ab98981fa605008175     5648 main/binary-amd64/Packages
- 458c8d59eddf8bcaabf882f0ae2a41dd64ce2cba6c09067e188228afd4ec1bd9     1334 main/binary-amd64/Packages.gz
- a98213425b2b2071fc7eb7105021f8897ccd5c3cc41eba1a9446ebf974d4635d     3386 main/binary-arm64/Packages
- a5e27fc62a08a084bf8d819a061ed6a160b71eb1a51c432684315e9646cdeb2f      897 main/binary-arm64/Packages.gz
+ b11ea4923243271ac161e026b79a9d961b52f6726e4eb9b0be5c230715b04ac9     5681 main/binary-amd64/Packages
+ ea3e0fbbd0984fe230c891ea76bcd668ef47e998c4da77e8f32fffcb9a8a395c     1380 main/binary-amd64/Packages.gz
+ e579d9207647336cc4dfb1a116759404d4c72feb53af76c8a8f1e4f19807dc31     3423 main/binary-arm64/Packages
+ f663a4d1ffa7ceb2604393830f27c991ff77e4dc8999994fe32c5a8a3d70c8d1      938 main/binary-arm64/Packages.gz
